@@ -1,27 +1,39 @@
-# Countermine board
+# Countermine
 
-Countermine checks new attacks on cryptography against the parameter sets people actually deploy.
+Countermine checks new attacks on cryptography against the cryptography people actually deploy.
 
-**[The board →](scoreboard/SCOREBOARD.md)**
+## [Who said what about which cryptography →](tracker/TRACKER.md)
 
-The first results it covers are the lattice theorems Anthropic formalized in Lean on 2026-11-30
-([anthropics/formal-math](https://github.com/anthropics/formal-math/tree/487d55985d80f85f6b749248c513ec43eae38336/lattices)).
-For each theorem and each parameter set, the board checks every hypothesis against the theorem's Lean statement. It
-lists the ones that fail, and gives the exponent E where all of them hold. Today it covers 13 sets: ML-KEM (FIPS 203),
-ML-DSA (FIPS 204), Microsoft SEAL's defaults and a Lattigo example set. None of them meets every hypothesis of any
-theorem checked so far.
+On 2026-12-02 the NSA, CISA and ONCD said that "American SI companies have disclosed discoveries that impact the
+security of some cryptography currently in use". No authority has said which primitive. The tracker collects what
+governments, browsers, the labs, vendors and named experts have said about each primitive since then (P-256, X25519,
+Ed25519, RSA, ML-KEM and the rest). Every entry is a quote, with a date and a link to its source.
 
-Every parameter links to its primary source at a pinned version. If a row is wrong, open an issue with the source.
+## Chrome's P-256 rule
+
+Chrome intends to stop trusting ECDSA P-256 CA keys on 2027-03-15. To check which of your domains serve a chain
+with one:
+
+```sh
+node check/chrome-p256.ts example.com other.org   # or: --file domains.txt
+```
+
+It inspects the chain your machine's OpenSSL builds. Chrome builds its own path, so confirm a flagged domain in Chrome.
+
+## [Lattice scoreboard →](scoreboard/SCOREBOARD.md)
+
+This checks Anthropic's Lean-verified lattice theorems of 2026-11-30 against 13 deployed parameter sets: ML-KEM,
+ML-DSA, Microsoft SEAL's defaults and a Lattigo example. None of them meets every hypothesis of any theorem checked so
+far.
 
 ## Run it
 
 Node 22.22 or later runs the TypeScript directly, with no dependencies.
 
 ```sh
-node --test "scoreboard/*.test.ts"   # tests
-node scoreboard/build.ts             # regenerates scoreboard/SCOREBOARD.md
+node --test "tracker/*.test.ts" "check/*.test.ts" "scoreboard/*.test.ts"
+node tracker/render.ts       # regenerates tracker/TRACKER.md from tracker/claims.json
+node scoreboard/build.ts     # regenerates scoreboard/SCOREBOARD.md
 ```
 
-- `scoreboard/params.ts`: the parameter sets and their sources
-- `scoreboard/score.ts`: the theorems' hypotheses and the checks
-- `scoreboard/build.ts`: writes the board
+If a quote or a parameter is wrong, open an issue with the source.

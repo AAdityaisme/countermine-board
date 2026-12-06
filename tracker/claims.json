@@ -1,0 +1,321 @@
+[
+  {
+    "date": "2026-11-30",
+    "who": "CIRG",
+    "kind": "expert",
+    "primitives": [
+      "ML-KEM",
+      "ML-DSA",
+      "lattice cryptography"
+    ],
+    "quote": "At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks.",
+    "url": "https://cirg.org/statements/1/",
+    "verified": true
+  },
+  {
+    "date": "2026-11-30",
+    "who": "CIRG",
+    "kind": "expert",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires.",
+    "url": "https://cirg.org/statements/1/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-01",
+    "who": "UK NCSC",
+    "kind": "government",
+    "primitives": [
+      "ML-KEM",
+      "ML-DSA",
+      "lattice cryptography"
+    ],
+    "quote": "While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA.",
+    "url": "http://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "verified": true
+  },
+  {
+    "date": "2026-12-01",
+    "who": "Anthropic (formal-math lattices README)",
+    "kind": "lab",
+    "primitives": [
+      "ML-KEM",
+      "ML-DSA",
+      "lattice cryptography"
+    ],
+    "quote": "The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "NSA (advisory PP-26-4956, as quoted by CSO)",
+    "kind": "government",
+    "primitives": [
+      "elliptic curves (general)"
+    ],
+    "quote": "elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA",
+    "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+    "verified": false
+  },
+  {
+    "date": "2026-12-02",
+    "who": "NSA (press statement, as quoted by CSO)",
+    "kind": "government",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "Frontier SI companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use…",
+    "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+    "verified": false
+  },
+  {
+    "date": "2026-12-02",
+    "who": "ONCD / NSA / CISA",
+    "kind": "government",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle",
+    "kind": "vendor",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "Filippo Valsorda",
+    "kind": "expert",
+    "primitives": [
+      "P-256",
+      "Ed25519"
+    ],
+    "quote": "They are explicitly calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications).",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "Filippo Valsorda",
+    "kind": "expert",
+    "primitives": [
+      "P-256",
+      "X25519",
+      "Ed25519"
+    ],
+    "quote": "This implicates X25519/Curve25519/Ed25519 along with P-256.",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "Filippo Valsorda",
+    "kind": "expert",
+    "primitives": [
+      "P-256",
+      "X25519",
+      "Ed25519"
+    ],
+    "quote": "Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "Filippo Valsorda",
+    "kind": "expert",
+    "primitives": [
+      "ML-DSA",
+      "ML-KEM"
+    ],
+    "quote": "ML-DSA and ML-KEM are doing fine and it’s what we need to move to ASAP, much quicker than we had planned.",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "who": "UK NCSC",
+    "kind": "government",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "Today's advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC's advised timelines to post-quantum cryptography (PQC) migration, with a particular focus on completing the highest priority actions by 1st January 2031.",
+    "deadline": "2031-01-01",
+    "url": "http://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Chrome (Google)",
+    "kind": "browser",
+    "primitives": [
+      "P-256"
+    ],
+    "quote": "As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1).",
+    "deadline": "2027-03-15",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Chrome (Google)",
+    "kind": "browser",
+    "primitives": [
+      "P-256",
+      "ML-KEM",
+      "X25519"
+    ],
+    "quote": "We strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768) to ensure your website's traffic is secure from emerging attacks.",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Mozilla (Firefox)",
+    "kind": "browser",
+    "primitives": [
+      "X25519",
+      "P-256",
+      "P-384",
+      "ML-KEM"
+    ],
+    "quote": "We will continue to prefer X25519MLKEM768 where possible, but promote the use of the stronger P-384 elliptic curve ahead of X25519 and P-256 where hybrid PQ is unavailable.",
+    "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Mozilla (Firefox)",
+    "kind": "browser",
+    "primitives": [
+      "P-256",
+      "X25519",
+      "RSA"
+    ],
+    "quote": "Some of the cryptography used in some Firefox components does still use weaker algorithms like P-256, Curve25519, or RSA-2048.",
+    "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Mozilla (Firefox)",
+    "kind": "browser",
+    "primitives": [
+      "P-256"
+    ],
+    "quote": "In parallel, we are evaluating interim mitigations to move away from weaker cryptosystems like P-256 in the Web PKI.",
+    "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Google Trust Services",
+    "kind": "vendor",
+    "primitives": [
+      "P-384"
+    ],
+    "quote": "GTS will temporarily stop ECDSA issuance until new ECDSA intermediates using NIST P-384 or higher keys are deployed.",
+    "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Google Trust Services",
+    "kind": "vendor",
+    "primitives": [
+      "P-256"
+    ],
+    "quote": "GTS will revoke all P-256 intermediates within the next 90 days.",
+    "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Cloudflare",
+    "kind": "vendor",
+    "primitives": [
+      "RSA",
+      "elliptic curves (general)"
+    ],
+    "quote": "For us, that means moving every system that depends on RSA or elliptic curve cryptography (together, sometimes called classical cryptography) to post-quantum cryptography, two years sooner than we’d planned.",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Bruce Schneier",
+    "kind": "expert",
+    "primitives": [
+      "elliptic curves (general)"
+    ],
+    "quote": "This implies a break to elliptic curve systems.",
+    "url": "https://www.schneier.com/?p=73093",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Bruce Schneier",
+    "kind": "expert",
+    "primitives": [
+      "elliptic curves (general)"
+    ],
+    "quote": "Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters.",
+    "url": "https://www.schneier.com/?p=73093",
+    "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "who": "Bruce Schneier (relaying an unverified tip)",
+    "kind": "expert",
+    "primitives": [
+      "P-256"
+    ],
+    "quote": "I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of “broken” than normal people do.)",
+    "url": "https://www.schneier.com/?p=73093",
+    "verified": true
+  },
+  {
+    "date": "2026-12-04",
+    "who": "Shafi Goldwasser (Fortune)",
+    "kind": "expert",
+    "primitives": [
+      "lattice cryptography"
+    ],
+    "quote": "The privately disclosed discoveries are distinct from Anthropic's publicly released research on lattice cryptography.",
+    "url": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/",
+    "verified": true
+  },
+  {
+    "date": "2026-12-05",
+    "who": "OpenAI and Anthropic",
+    "kind": "lab",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "verified": true
+  },
+  {
+    "date": "2026-12-05",
+    "who": "OpenAI and Anthropic",
+    "kind": "lab",
+    "primitives": [
+      "unnamed"
+    ],
+    "quote": "The weaknesses are in the underlying mathematics and have always existed.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "verified": true
+  }
+]
