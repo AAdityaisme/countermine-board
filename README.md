@@ -37,3 +37,9 @@ node scoreboard/build.ts     # regenerates scoreboard/SCOREBOARD.md
 ```
 
 If a quote or a parameter is wrong, open an issue with the source.
+
+## License
+
+Apache License 2.0 ([LICENSE](LICENSE)), copyright 2026 Aadi Sharma. `verdicts/Verdicts/BelowThreshold.lean` holds lemmas
+copied from [anthropics/formal-math](https://github.com/anthropics/formal-math), under the same license; its license and
+notice are beside it. The quotes in the tracker belong to the people and organizations they name.
