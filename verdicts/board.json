@@ -1,0 +1,292 @@
+{
+  "formalMath": "487d55985d80f85f6b749248c513ec43eae38336",
+  "entries": [
+    {
+      "set": "ML-KEM-512",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_512_moduleLWE",
+        "line": 15
+      }
+    },
+    {
+      "set": "ML-KEM-512",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_512_lemma",
+        "line": 17
+      }
+    },
+    {
+      "set": "ML-KEM-512",
+      "theorem": "MLKEMLike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_512_mlkemFamily",
+        "line": 19
+      }
+    },
+    {
+      "set": "ML-KEM-768",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_768_moduleLWE",
+        "line": 21
+      }
+    },
+    {
+      "set": "ML-KEM-768",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_768_lemma",
+        "line": 23
+      }
+    },
+    {
+      "set": "ML-KEM-768",
+      "theorem": "MLKEMLike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_768_mlkemFamily",
+        "line": 25
+      }
+    },
+    {
+      "set": "ML-KEM-1024",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_1024_moduleLWE",
+        "line": 27
+      }
+    },
+    {
+      "set": "ML-KEM-1024",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_1024_lemma",
+        "line": 29
+      }
+    },
+    {
+      "set": "ML-KEM-1024",
+      "theorem": "MLKEMLike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_kem_1024_mlkemFamily",
+        "line": 31
+      }
+    },
+    {
+      "set": "ML-DSA-44",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_dsa_44_moduleLWE",
+        "line": 33
+      }
+    },
+    {
+      "set": "ML-DSA-44",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_dsa_44_lemma",
+        "line": 35
+      }
+    },
+    {
+      "set": "ML-DSA-44",
+      "theorem": "MLDSALike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_dsa_44_mldsaFamily",
+        "line": 37
+      }
+    },
+    {
+      "set": "ML-DSA-65",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "by type"
+      }
+    },
+    {
+      "set": "ML-DSA-65",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "by type"
+      }
+    },
+    {
+      "set": "ML-DSA-65",
+      "theorem": "MLDSALike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_dsa_65_mldsaFamily",
+        "line": 39
+      }
+    },
+    {
+      "set": "ML-DSA-87",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "by type"
+      }
+    },
+    {
+      "set": "ML-DSA-87",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "by type"
+      }
+    },
+    {
+      "set": "ML-DSA-87",
+      "theorem": "MLDSALike.KeyRecoveryInFamiliesTheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.ml_dsa_87_mldsaFamily",
+        "line": 41
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=1024",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_1024_moduleLWE",
+        "line": 44,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=1024",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_1024_lemma",
+        "line": 46
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=2048",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_2048_moduleLWE",
+        "line": 49,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=2048",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_2048_lemma",
+        "line": 51
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=4096",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_4096_moduleLWE",
+        "line": 54,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=4096",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_4096_lemma",
+        "line": 60
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=8192",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_8192_moduleLWE",
+        "line": 67,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=8192",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_8192_lemma",
+        "line": 73
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=16384",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_16384_moduleLWE",
+        "line": 80,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=16384",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_16384_lemma",
+        "line": 86
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=32768",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_32768_moduleLWE",
+        "line": 93,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "SEAL v4.7.3 default n=32768",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.seal_v4_7_3_default_n_32768_lemma",
+        "line": 99
+      }
+    },
+    {
+      "set": "Lattigo v6.2.0 example CKKS PN16QP1761",
+      "theorem": "ModuleLWETheorem",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.lattigo_v6_2_0_example_ckks_pn16qp1761_moduleLWE",
+        "line": 106,
+        "note": "the proof's threshold, 2^108, exceeds n"
+      }
+    },
+    {
+      "set": "Lattigo v6.2.0 example CKKS PN16QP1761",
+      "theorem": "secretFinder_solves_of_room",
+      "proof": {
+        "kind": "lean",
+        "name": "Verdicts.Board.lattigo_v6_2_0_example_ckks_pn16qp1761_lemma",
+        "line": 109
+      }
+    }
+  ]
+}
